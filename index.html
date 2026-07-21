@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gabriele Lopes — Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">GL<span class="accent">.</span></a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">Sobre</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projetos</a></li>
+        <li><a href="#experience">Experiência</a></li>
+        <li><a href="#contact">Contato</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+          <span class="theme-toggle__icon" id="themeIcon">☀️</span>
+        </button>
+        <button class="nav__burger" id="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+ 
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero__content fade-in">
+      <div class="hero__eyebrow">
+        <span class="dot pulse"></span>
+        Disponível para estágio &amp; jovem aprendiz
+      </div>
+      <h1 class="hero__name">
+        Gabriele<br />
+        <span class="hero__name--accent">Lopes</span>
+      </h1>
+      <p class="hero__role">
+        <span class="typing" id="typingText"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero__desc">
+        Atualmente curso Técnico em Informática no Cotemig, onde venho desenvolvendo conhecimentos em desenvolvimento web,
+         programação, redes e infraestrutura. Busco oportunidades para adquirir experiência prática,
+          aplicar minhas habilidades e continuar evoluindo na área de TI.
+      </p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h7"/></svg>
+          Ver Projetos
+        </a>
+       <a href="assets/curriculo.pdf" class="btn btn--ghost" download>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+  </svg>
+  Download Currículo
+</a>
+        <a href="#contact" class="btn btn--outline">Entrar em Contato</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">01 — Sobre Mim</span>
+        <h2 class="section__title">Quem sou eu</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__card reveal">
+          <div class="about__avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-initials">GL</div>
+          </div>
+          <div class="about__text">
+            <p>Tenho <strong>17 anos</strong> e sou estudante de <strong>Técnico em Informática no Cotemig</strong> — uma das melhores escolas técnicas de Minas Gerais.</p>
+            <p>Meu interesse se divide entre diversas áreas da TI: <strong> desenvolvimento web, redes de computadores e hardware. Cada área me apresenta um novo desafio e uma nova forma de enxergar os problemas.</p>
+            <p>Acredito que tecnologia é sobre resolver problemas reais — e estou aqui para aprender, crescer e fazer a diferença.</p>
+          </div>
+        </div>
+        <div class="about__stats reveal">
+          <div class="stat-card">
+            <div class="stat-card__number">4+</div>
+            <div class="stat-card__label">Certificações Cisco</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__number">6+</div>
+            <div class="stat-card__label">Tecnologias estudadas</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__number">2026</div>
+            <div class="stat-card__label">Conclusão do técnico</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__number">∞</div>
+            <div class="stat-card__label">Vontade de aprender</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMAÇÃO -->
+  <section class="section section--alt" id="education">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">02 — Formação</span>
+        <h2 class="section__title">Acadêmica</h2>
+      </div>
+      <div class="education__card reveal">
+        <div class="education__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </div>
+        <div class="education__info">
+          <div class="education__badge">Em andamento</div>
+          <h3>Técnico em Informática</h3>
+          <p class="education__school">Cotemig — Centro Tecnológico de Minas Gerais</p>
+          <p class="education__period">Previsão de conclusão: Dezembro de 2026</p>
+          <div class="education__topics">
+            <span>Desenvolvimento Web</span>
+            <span>Redes de Computadores</span>
+            <span>Sistemas Operacionais</span>
+            <span>Infraestrutura</span>
+            <span>Banco de Dados</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="section" id="certs">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">03 — Certificações</span>
+        <h2 class="section__title">Cursos &amp; Badges</h2>
+      </div>
+      <div class="certs__grid">
+        <div class="cert-card reveal">
+          <div class="cert-card__logo cisco">CISCO</div>
+          <div class="cert-card__info">
+            <h4>Introdução à Cibersegurança</h4>
+            <p>Cisco Networking Academy</p>
+            <div class="cert-card__badge">Concluído</div>
+          </div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-card__logo cisco">CISCO</div>
+          <div class="cert-card__info">
+            <h4>Introdução à IoT e Transformação Digital</h4>
+            <p>Cisco Networking Academy</p>
+            <div class="cert-card__badge">Concluído</div>
+          </div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-card__logo cisco">CISCO</div>
+          <div class="cert-card__info">
+            <h4>Digital Awareness</h4>
+            <p>Cisco Networking Academy</p>
+            <div class="cert-card__badge">Concluído</div>
+          </div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-card__logo cisco">CISCO</div>
+          <div class="cert-card__info">
+            <h4>Introdução à IA Moderna</h4>
+            <p>Cisco Networking Academy</p>
+            <div class="cert-card__badge">Concluído</div>
+          </div>
+        </div>
+        <div class="cert-card cert-card--soon reveal">
+          <div class="cert-card__logo soon">+</div>
+          <div class="cert-card__info">
+            <h4>Próxima Certificação</h4>
+            <p>Em breve...</p>
+            <div class="cert-card__badge cert-card__badge--soon">Em Breve</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">04 — Habilidades</span>
+        <h2 class="section__title">Hard &amp; Soft Skills</h2>
+      </div>
+
+      <div class="skills__block reveal">
+        <h3 class="skills__subtitle">Habilidades Técnicas</h3>
+        <div class="skills__grid">
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 8l3 3-3 3M13 14h4"/></svg>
+            </div>
+            <h4>Redes de Computadores</h4>
+            <div class="skill-card__level">
+              <div class="skill-bar" data-level="55"></div>
+            </div>
+            <span class="skill-card__tag">Básico / Intermediário</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 18l6-6-6-6M8 6L2 12l6 6"/></svg>
+            </div>
+            <h4>HTML5 &amp; CSS3</h4>
+            <div class="skill-card__level">
+              <div class="skill-bar" data-level="70"></div>
+            </div>
+            <span class="skill-card__tag">Intermediário</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h4>Python</h4>
+            <div class="skill-card__level">
+              <div class="skill-bar" data-level="60"></div>
+            </div>
+            <span class="skill-card__tag">Básico / Intermediário</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <h4>MySQL</h4>
+            <div class="skill-card__level">
+              <div class="skill-bar" data-level="40"></div>
+            </div>
+            <span class="skill-card__tag">Básico</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h4>Hardware</h4>
+            <div class="skill-card__level">
+              <div class="skill-bar" data-level="75"></div>
+            </div>
+            <span class="skill-card__tag">Básico / Intermediário</span>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+            </div>
+            <h4>Inglês</h4>
+            <div class="skill-card__level">
+              <div class="skill-bar" data-level="50"></div>
+            </div>
+            <span class="skill-card__tag">Básico / Intermediário</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills__block soft reveal">
+        <h3 class="skills__subtitle">Competências Pessoais</h3>
+        <div class="soft__grid">
+          <div class="soft-card">
+            <div class="soft-card__icon">.</div>
+            <span>Comunicação assertiva</span>
+          </div>
+          <div class="soft-card">
+            <div class="soft-card__icon">.</div>
+            <span>Trabalho em equipe</span>
+          </div>
+          <div class="soft-card">
+            <div class="soft-card__icon">.</div>
+            <span>Adaptabilidade e flexibilidade</span>
+          </div>
+          <div class="soft-card">
+            <div class="soft-card__icon">.</div>
+            <span>Proatividade</span>
+          </div>
+          <div class="soft-card">
+            <div class="soft-card__icon">.</div>
+            <span>Aprendizado rápido</span>
+          </div>
+          <div class="soft-card">
+            <div class="soft-card__icon">.</div>
+            <span>Resolução de problemas complexos</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">05 — Projetos</span>
+        <h2 class="section__title">O que estou construindo</h2>
+      </div>
+      <div class="projects__grid">
+
+        <div class="project-card reveal">
+          <div class="project-card__header">
+            <div class="project-card__dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="project-card__tag">Python</div>
+          </div>
+          <h3>Flask loja</h3>
+          <p>Aplicação web desenvolvida com Flask, utilizando Python,
+             HTML/CSS e banco de dados para gerenciamento de produtos e funcionalidades do sistema.</p>
+          <div class="project-card__tech">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>HTML/CSS </span>
+            <span>MySQL</span>
+            </span>
+          </div>
+          <a href="https://github.com/glopesl8/flask_loja.tech" target="_blank" class="project-card__link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            Ver no GitHub
+          </a>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-card__header">
+            <div class="project-card__dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="project-card__tag">Flask</div>
+          </div>
+          <h3>TMDB Movie API</h3>
+          <p>Aplicação desenvolvida em Python que consome a API do TMDB para pesquisar e exibir informações de 
+            filmes em tempo real, aplicando integração com APIs REST e manipulação de dados.</p>
+          <div class="project-card__tech">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>API REST</span>
+          
+          </div>
+          <a href="https://github.com/glopesl8/tmdb-movie-api-python" target="_blank" class="project-card__link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            Ver no GitHub
+          </a>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-card__header">
+            <div class="project-card__dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="project-card__tag">Web</div>
+          </div>
+          <h3>Lista de Tarefas (To-Do List)</h3>
+          <p>Projeto de uma lista de tarefas interativa</p>
+          <div class="project-card__tech">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+          </div>
+          <a href="https://github.com/glopesl8/Lista-de-Tarefas-To-Do-List-" target="_blank" class="project-card__link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            Ver no GitHub
+          </a>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-card__header">
+            <div class="project-card__dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="project-card__tag">Redes</div>
+          </div>
+          <h3>Infraestrutura de Rede Empresarial</h3>
+          <p>Simulação de uma rede corporativa desenvolvida no Cisco Packet Tracer,
+             composta por oito departamentos interligados por um roteador central,
+             utilizando endereçamento IPv4, sub-redes e compartilhamento de recursos.</p>
+          <div class="project-card__tech">
+            <span>Cisco Packet Tracer</span>
+            <span>IPv4</span>
+            <span>Redes</span>
+          </div>
+          <a href="https://github.com/glopesl8/packet-tracer-rede-corporativa" target="_blank" class="project-card__link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            Ver no GitHub
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIÊNCIA -->
+  <section class="section section--alt" id="experience">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">06 — Experiência</span>
+        <h2 class="section__title">Trajetória</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__period">Experiência Profissional</div>
+            <h3>Estágio em Marketing &amp; Tecnologia</h3>
+            <p class="timeline__company">Agência de Marketing Digital</p>
+            <p>Atuei em ambiente que une criatividade e tecnologia, contribuindo com soluções práticas em diferentes frentes do trabalho digital.</p>
+            <div class="timeline__activities">
+              <div class="activity-item">
+                <span class="activity-icon">.</span>
+                <span>Criação de artes e peças visuais para mídias sociais</span>
+              </div>
+              <div class="activity-item">
+                <span class="activity-icon">.</span>
+                <span>Edição de vídeos para campanhas digitais</span>
+              </div>
+              <div class="activity-item">
+                <span class="activity-icon">.</span>
+                <span>Desenvolvimento de soluções com Inteligência Artificial</span>
+              </div>
+              <div class="activity-item">
+                <span class="activity-icon">.</span>
+                <span>Criação de automações para otimizar processos</span>
+              </div>
+              <div class="activity-item">
+                <span class="activity-icon">.</span>
+                <span>Organização e gestão de conteúdo digital</span>
+              </div>
+              <div class="activity-item">
+                <span class="activity-icon">.</span>
+                <span>Apoio em projetos tecnológicos da equipe</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="timeline__item timeline__item--future reveal">
+          <div class="timeline__dot timeline__dot--future"></div>
+          <div class="timeline__content">
+            <div class="timeline__period">Próximo passo</div>
+            <h3>Estágio / Jovem Aprendiz em TI</h3>
+            <p class="timeline__company">Aberta a oportunidades</p>
+            <p>Busco minha próxima experiência na área de Tecnologia da Informação — desenvolvimento, redes, suporte ou qualquer área onde eu possa aprender e contribuir.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OBJETIVOS -->
+  <section class="section" id="goals">
+    <div class="container">
+      <div class="goals__wrapper reveal">
+        <div class="goals__quote">
+          <div class="goals__quote-mark">"</div>
+          <blockquote>
+            A mente que se abre a uma nova ideia jamais volta ao seu tamanho original
+          </blockquote>
+          <cite>— Albert Einstein</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LABORATÓRIO (TERMINAL) -->
+  <section class="section section--alt" id="lab">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">07 — Laboratório</span>
+        <h2 class="section__title">Aprendendo agora</h2>
+      </div>
+      <div class="terminal reveal">
+        <div class="terminal__bar">
+          <span class="terminal__dot red"></span>
+          <span class="terminal__dot yellow"></span>
+          <span class="terminal__dot green"></span>
+          <span class="terminal__title">gabrielelopesleite@gmail.com:~/lab</span>
+        </div>
+        <div class="terminal__body" id="terminalBody">
+          <div class="terminal__line">
+            <span class="t-prompt">gabrielelopesleite@gmail.com:~$</span>
+            <span class="t-cmd"> cat learning.txt</span>
+          </div>
+          <div class="terminal__output">
+            <div class="t-section">
+              <span class="t-comment"># Tecnologias em aprendizado ativo</span>
+            </div>
+            <div class="t-item"><span class="t-key">language</span><span class="t-op">:</span><span class="t-val"> Python</span><span class="t-tag"> // automação e back-end</span></div>
+            <div class="t-item"><span class="t-key">framework</span><span class="t-op">:</span><span class="t-val"> Flask</span><span class="t-tag"> // aplicações web</span></div>
+            <div class="t-item"><span class="t-key">database</span><span class="t-op">:</span><span class="t-val"> MySQL</span><span class="t-tag"> // banco de dados relacional</span></div>
+            <div class="t-item"><span class="t-key">networking</span><span class="t-op">:</span><span class="t-val"> Cisco Packet Tracer</span><span class="t-tag"> // conceitos simulações</span></div>
+            <div class="t-section">
+              
+            <div class="terminal__line">
+              <span class="t-prompt">gabrielelopesleite@gmail.com:~$</span>
+              <span class="t-cursor">▋</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">08 — Contato</span>
+        <h2 class="section__title">Vamos conversar?</h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__text reveal">
+          <p>Estou disponível para oportunidades de estágio, jovem aprendiz ou emprego na área de TI. Se você tem uma vaga ou quer trocar uma ideia sobre tecnologia, fique à vontade para entrar em contato!</p>
+           <a href="assets/curriculo.pdf" class="btn btn--ghost" download>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+  </svg>
+  Download Currículo
+</a>
+        </div>
+            <svg class="contact-card__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+          <a href="https://github.com/glopesl8" target="_blank" class="contact-card">
+            <div class="contact-card__icon github">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </div>
+            <div class="contact-card__info">
+              <span class="contact-card__label">GitHub</span>
+              <span class="contact-card__value">glopesl8</span>
+            </div>
+            <svg class="contact-card__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+          <a href="mailto:gabriele@email.com" class="contact-card">
+            <div class="contact-card__icon email">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+            </div>
+            <div class="contact-card__info">
+              <span class="contact-card__label">E-mail</span>
+              <span class="contact-card__value">gabrielelopesleite@gmail.com</span>
+            </div>
+            <svg class="contact-card__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+
+     
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
